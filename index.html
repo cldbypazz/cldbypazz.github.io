@@ -207,6 +207,7 @@
       <button id="mergeMelon" class="game-button">Merge Mellon</button>
       <button id="plantsvsZombies" class="game-button">Plants VS Zombies</button>
       <button id="rocketPult" class="game-button">Rocketpult</button>
+      <button id="gtaThree" class="game-button">GTA</button>
     </center>
     
     <button id="adminToggleBtn">Open Panel</button> // add back neonAscend - add back artificialIntelegence - add back windowsEmulatorButton
@@ -327,7 +328,8 @@
           mergeMelon: "https://juegosgratispuntocom.github.io/games/html5/merge-melon/index.html",
           plantsvsZombies: "https://juegosgratispuntocom.github.io/games/flash/pvz/index.html",
           rocketPult: "https://juegosgratispuntocom.github.io/games/html5/rocketpult/index.html",
-          gameSubmissions: "https://forms.gle/YoP19P9T24chC4zv9"
+          gameSubmissions: "https://forms.gle/YoP19P9T24chC4zv9",
+          gtaThree: "https://gtavc.armdev.cn/"
         };
 
         function openGameInNewTab(url, message="") {
@@ -430,6 +432,7 @@
         document.getElementById('plantsvsZombies').onclick = () => openGameInNewTab(urls.plantsvsZombies);
         document.getElementById('rocketPult').onclick = () => openGameInNewTab(urls.rocketPult);
         document.getElementById('gameSubmissions').onclick = () => openGameInNewTab(urls.gameSubmissions);
+        document.getElementById('gtaThree').onclick = () => openGameInNewTab(urls.gtaThree);
 
         // -- VERSION CHECKER SCRIPT --
         const CURRENT_VERSION = "90"; // VERSION
